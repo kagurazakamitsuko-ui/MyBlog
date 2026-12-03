@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#141a20">
+    <meta name="description" content="Kagurazaka Mitsuko's little corner of the internet. Notes, projects, and the things in between.">
+    <meta property="og:title" content="Kagurazaka Mitsuko | A little corner of the internet">
+    <meta property="og:description" content="Notes, projects, and the things in between.">
+    <meta property="og:type" content="website">
+    <link rel="canonical" href="https://kagurazakamitsuko-ui.github.io/MyBlog/">
+    <meta property="og:url" content="https://kagurazakamitsuko-ui.github.io/MyBlog/">
+    <meta property="og:image" content="https://kagurazakamitsuko-ui.github.io/MyBlog/woodland.webp">
+    <title>About me | Kagurazaka Mitsuko</title>
+    <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+    <link rel="alternate" type="application/rss+xml" title="Mitsuko's notebook" href="./feed.xml">
+    <link rel="stylesheet" href="./pixel-font.css">
+    <link rel="stylesheet" href="./body-font.css">
+    <link rel="stylesheet" href="./styles.css">
+    <script type="module" src="./app.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="mobile-header">
+      <a class="mobile-brand" href="#/about">MITSUKO'S CORNER</a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="sidebar" aria-label="Open navigation">
+        <img src="./menu-2.svg" alt="" width="24" height="24">
+      </button>
+    </header>
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#/about" aria-label="Mitsuko's little corner, home">
+        <span>MITSUKO'S</span>
+        <span>LITTLE CORNER<span class="brand-star" aria-hidden="true">*</span></span>
+      </a>
+      <p class="site-description">Notes, projects &amp; whatever else.</p>
+      <nav aria-label="Main navigation" class="navigation">
+        <a href="#/posts" data-nav="posts"><img src="./notebook.svg" alt="" width="25" height="25"><span>Posts</span></a>
+        <a href="#/projects" data-nav="projects"><img src="./device-gamepad-2.svg" alt="" width="25" height="25"><span>Things I make</span></a>
+        <a href="#/about" data-nav="about" aria-current="page"><img src="./user-circle.svg" alt="" width="25" height="25"><span>About me</span></a>
+        <a href="#/categories" data-nav="categories"><img src="./folders.svg" alt="" width="25" height="25"><span>Categories</span></a>
+        <a href="#/tags" data-nav="tags"><img src="./tag.svg" alt="" width="25" height="25"><span>Tags</span></a>
+      </nav>
+      <div class="sidebar-note"><span aria-hidden="true">( ᵔ ⩊ ᵔ )</span><p>A small place on a<br>very big internet.</p></div>
+      <footer class="sidebar-footer">
+        <a href="./feed.xml" class="rss-link"><img src="./rss.svg" alt="" width="16" height="16">Follow via RSS</a>
+        <p>© <span data-year>2026</span> Kagurazaka Mitsuko</p>
+      </footer>
+    </aside>
+    <main id="main" class="site-main" tabindex="-1">
+      <div id="page"></div>
+      <footer class="page-footer"><span>Thanks for stopping by.</span><a href="#/about" class="footer-home">Make yourself at home.</a></footer>
+    </main>
+    <noscript><div class="noscript-note"><h1>Kagurazaka Mitsuko</h1><p>Welcome to my little corner of the internet. Turn on JavaScript to browse the notebook, projects, and about page.</p></div></noscript>
+  </body>
+</html>
