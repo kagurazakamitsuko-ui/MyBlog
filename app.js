@@ -34,12 +34,7 @@ function aboutPage() {
         <div class="intro-copy"><p class="greeting">Oh, hey there!</p><h2>I’m ${escape(profile.name)}.</h2><p class="welcome">${escape(profile.introduction)}</p>${profile.paragraphs.map(text => `<p>${escape(text)}</p>`).join('')}</div>
         <figure class="mascot"><img src="./pond-friend.webp" alt="A little pixel-art frog reading a notebook on a lily pad" width="216" height="216"><figcaption>A fellow notebook enjoyer.</figcaption></figure>
       </section>
-      <section class="around-section"><h2>What’s around here?</h2><div class="around-links">
-        <a class="around-link" href="#/posts"><span class="around-icon">${icon('notebook', 28)}</span><span><strong>Notes &amp; ramblings</strong><span>Thoughts, discoveries, and the occasional rabbit hole.</span></span></a>
-        <a class="around-link" href="#/projects"><span class="around-icon">${icon('device-gamepad-2', 28)}</span><span><strong>Things I make</strong><span>Moonlight Castle, Token Miner, and whatever comes next.</span></span></a>
-      </div></section>
       ${contact}
-      <aside class="small-note">${icon('coffee', 21)}<p>This little site is just getting started. More soon.</p></aside>
       ${posts.length ? `<section class="latest-section"><div class="section-heading"><h2>From the notebook</h2><a href="#/posts">All posts</a></div><div class="latest-posts">${posts.slice(0, 2).map(post => postPreview(post, true)).join('')}</div></section>` : ''}
     </div>`;
 }
