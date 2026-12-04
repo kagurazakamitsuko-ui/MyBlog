@@ -3,11 +3,8 @@
   <channel>
     <title>Mitsuko's notebook</title>
     <link>https://kagurazakamitsuko-ui.github.io/MyBlog/</link>
-    <description>Kagurazaka Mitsuko's little corner of the internet. The initial entries are sample writing.</description>
+    <description>Notes and updates from Kagurazaka Mitsuko.</description>
     <language>en</language>
     <atom:link href="https://kagurazakamitsuko-ui.github.io/MyBlog/feed.xml" rel="self" type="application/rss+xml"/>
-    <item><title>[Sample] A little corner of the internet</title><link>https://kagurazakamitsuko-ui.github.io/MyBlog/#/posts/a-little-corner</link><guid>https://kagurazakamitsuko-ui.github.io/MyBlog/#/posts/a-little-corner</guid><pubDate>Thu, 03 Dec 2026 12:00:00 GMT</pubDate><description>Sample writing: On making a place to put the things that matter to you.</description><category>Ramblings</category></item>
-    <item><title>[Sample] Leave room for the detour</title><link>https://kagurazakamitsuko-ui.github.io/MyBlog/#/posts/leave-room-for-the-detour</link><guid>https://kagurazakamitsuko-ui.github.io/MyBlog/#/posts/leave-room-for-the-detour</guid><pubDate>Wed, 02 Dec 2026 12:00:00 GMT</pubDate><description>Sample writing: A small reminder that curiosity is a perfectly good reason.</description><category>Notes</category></item>
-    <item><title>[Sample] Hello, world. Again.</title><link>https://kagurazakamitsuko-ui.github.io/MyBlog/#/posts/hello-world</link><guid>https://kagurazakamitsuko-ui.github.io/MyBlog/#/posts/hello-world</guid><pubDate>Tue, 01 Dec 2026 12:00:00 GMT</pubDate><description>Sample writing: Every notebook needs a first page. This is that page.</description><category>Site updates</category></item>
   </channel>
 </rss>

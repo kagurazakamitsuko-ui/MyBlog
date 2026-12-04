@@ -21,3 +21,10 @@ Tabler Icons: MIT-licensed outline icons from https://github.com/tabler/tabler-i
 
 The favicon is a simple letter M in a square. The page background is a native CSS pattern.
 
+## Steam game artwork
+
+- `moonlight-castle.jpg`: official Steam header artwork for Moonlight Castle: Easy Idle Defense, https://store.steampowered.com/app/4837060/Moonlight_Castle_Easy_Idle_Defense/
+- `token-miner.jpg`: official Steam header artwork for Token Miner, https://store.steampowered.com/app/5576430/Token_Miner/
+
+Both games list Kagurazaka Mitsuko as developer and publisher. Their artwork is used here to showcase the creator's own games.
+

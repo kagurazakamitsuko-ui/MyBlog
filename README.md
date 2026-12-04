@@ -1,12 +1,12 @@
 # Mitsuko's little corner
 
-A personal website for **Kagurazaka Mitsuko**. Dark patterned backgrounds, pixel-style headings, an original woodland banner, a notebook frog, posts, category and tag browsing, and search.
+A personal website for **Kagurazaka Mitsuko**. Dark patterned backgrounds, pixel-style headings, an original woodland banner, a notebook frog, and a home for games and writing.
 
 Website: https://kagurazakamitsuko-ui.github.io/MyBlog/
 
 ## Edit the site
 
-Edit `site-data.js` to update the introduction, write posts, add projects, and supply your email or social links. The included writing is clearly labeled as sample content. Projects start with an intentional empty state until you add your real projects.
+Edit `site-data.js` to update the introduction, write posts, add projects, and supply your email or social links. There are no starter posts. The projects section features **Moonlight Castle: Easy Idle Defense** and **Token Miner**, with their official Steam cover art and store links. The navigation contains Posts, Things I make, and About me.
 
 The site uses plain HTML, CSS, and JavaScript. Everything lives in this directory, including locally hosted fonts, images, and icons. There is no build step, dependency installation, analytics, or external embed.
 
